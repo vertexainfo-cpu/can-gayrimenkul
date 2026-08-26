@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f4f8fb" />
+  <meta name="description" content="Can Gayrimenkul için hazırlanan premium demo web sitesi. Büyük ölçekli gayrimenkul şirketi için modern, ferah ve kurumsal emlak deneyimi." />
+  <title>Can Gayrimenkul | Premium Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-progress"><span id="pageProgress"></span></div>
+
+  <header class="site-header" id="top">
+    <div class="shell header-row">
+      <a class="brand" href="#top" aria-label="Can Gayrimenkul ana sayfa">
+        <img src="assets/can-monogram.svg" alt="Can Gayrimenkul monogramı" class="brand-logo" />
+        <div class="brand-copy">
+          <strong>CAN GAYRİMENKUL</strong>
+          <small>Premium Gayrimenkul Danışmanlığı</small>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Ana menü">
+        <a href="#ilanlar">İlanlar</a>
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#projeler">Projeler</a>
+        <a href="#ekip">Ekibimiz</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="soft-btn" type="button" data-open="search">Akıllı Arama</button>
+        <button class="solid-btn" type="button" data-open="valuation">Ücretsiz Değerleme</button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-label="Menüyü aç"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <a href="#ilanlar">İlanlar</a>
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#projeler">Projeler</a>
+      <a href="#ekip">Ekibimiz</a>
+      <a href="#iletisim">İletişim</a>
+      <button class="solid-btn full" type="button" data-open="valuation">Ücretsiz Değerleme</button>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="hero-slides" aria-hidden="true">
+        <div class="hero-slide active" style="background-image:url('https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=1800')"></div>
+        <div class="hero-slide" style="background-image:url('https://images.pexels.com/photos/7031406/pexels-photo-7031406.jpeg?auto=compress&cs=tinysrgb&w=1800')"></div>
+        <div class="hero-slide" style="background-image:url('https://images.pexels.com/photos/323705/pexels-photo-323705.jpeg?auto=compress&cs=tinysrgb&w=1800')"></div>
+      </div>
+      <div class="hero-overlay"></div>
+
+      <div class="shell hero-grid">
+        <div class="hero-copy reveal visible">
+          <span class="eyebrow">Ordu merkezli · yüksek ölçekli portföy yönetimi</span>
+          <h1>Büyük ölçekli bir marka için ferah, güçlü ve <em>üst seviye gayrimenkul vitrini.</em></h1>
+          <p>Can Gayrimenkul için hazırlanan bu demo; büyük şirket hissi veren görsel kurgu, çok görselli ilan akışı, proje vitrini, danışman yönetimi ve mobilde sorunsuz çalışan premium bir kullanıcı deneyimi üzerine kurgulandı.</p>
+          <div class="hero-actions">
+            <button class="solid-btn" type="button" data-open="search">Portföyü İncele</button>
+            <a class="soft-btn" href="#projeler">Projeleri Gör</a>
+          </div>
+
+          <div class="live-stats">
+            <article><strong data-count="35">0</strong><small>Aktif İlan</small></article>
+            <article><strong data-count="5">0</strong><small>Hizmet Bölgesi</small></article>
+            <article><strong data-count="12">0</strong><small>Devam Eden Proje</small></article>
+            <article><strong data-count="148">0</strong><small>Tamamlanan İşlem</small></article>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal visible delay-1">
+          <div class="hero-card-top">
+            <span>Ofis Sahibi</span>
+            <strong>Hatice T.</strong>
+          </div>
+          <div class="hero-card-grid">
+            <article><small>Telefon</small><strong>0 (532) 715 17 52</strong></article>
+            <article><small>Merkez</small><strong>Ordu</strong></article>
+            <article><small>Bölgeler</small><strong>Altınordu · Perşembe</strong></article>
+            <article><small>Uzmanlık</small><strong>Konut · Yatırım · Proje</strong></article>
+          </div>
+          <button class="card-link" type="button" data-open="valuation">Mülkünüz için ön değerlendirme alın</button>
+        </aside>
+      </div>
+
+      <div class="shell hero-footer reveal visible delay-2">
+        <div class="hero-stat"><strong>Kurumsal Yapı</strong><small>Ferah, profesyonel ve büyük şirket hissi veren tasarım sistemi.</small></div>
+        <div class="hero-stat"><strong>Çok Görselli Sunum</strong><small>İlan kartlarında ve detayda birden fazla görsel ve özet teknik alan.</small></div>
+        <div class="hero-stat"><strong>Proje Vitrini</strong><small>Devam eden ve tamamlanan projeleri öne çıkaran satış odaklı kurgu.</small></div>
+        <div class="hero-slider-nav">
+          <button type="button" class="arrow-btn" id="heroPrev" aria-label="Önceki">‹</button>
+          <div class="dots" id="heroDots"></div>
+          <button type="button" class="arrow-btn" id="heroNext" aria-label="Sonraki">›</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="search-ribbon reveal visible">
+      <div class="shell search-ribbon-inner">
+        <label><span>İşlem Türü</span><select id="quickType"><option value="all">Tümü</option><option value="satilik">Satılık</option><option value="kiralik">Kiralık</option></select></label>
+        <label><span>Kategori</span><select id="quickCategory"><option value="all">Tümü</option><option value="daire">Daire</option><option value="villa">Villa</option><option value="arsa">Arsa</option><option value="ticari">Ticari</option></select></label>
+        <label><span>Bölge</span><select id="quickRegion"><option value="all">Tümü</option><option value="altinordu">Altınordu</option><option value="persembe">Perşembe</option><option value="gulyali">Gülyalı</option><option value="ulubey">Ulubey</option><option value="kesap">Keşap</option></select></label>
+        <button class="solid-btn full" type="button" id="quickSearchBtn">Uygun İlanları Göster</button>
+      </div>
+    </section>
+
+    <section class="section" id="ilanlar">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow dark">Öne Çıkan Portföy</span>
+            <h2>Büyük şirket etkisi yaratan, görsel odaklı <em>ilan deneyimi.</em></h2>
+          </div>
+          <button class="soft-pill" type="button" data-open="search">Detaylı Filtrele</button>
+        </div>
+        <div class="listing-grid" id="listingGrid"></div>
+      </div>
+    </section>
+
+    <section class="section alt-section" id="hizmetler">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow dark">Hizmet Alanları</span>
+            <h2>Konut, yatırım, proje ve ticari mülkler için <em>uçtan uca yaklaşım.</em></h2>
+          </div>
+        </div>
+        <div class="service-grid">
+          <article class="service-card reveal"><span>01</span><h3>Konut Satış Yönetimi</h3><p>Doğru fiyatlama, güçlü sunum ve hızlı müşteri eşleşmesi.</p></article>
+          <article class="service-card reveal delay-1"><span>02</span><h3>Yatırım Danışmanlığı</h3><p>Bölgesel fırsatları ve değer artış potansiyelini birlikte okuyan danışmanlık yapısı.</p></article>
+          <article class="service-card reveal delay-2"><span>03</span><h3>Proje Pazarlama</h3><p>Devam eden ve teslim edilen projeler için kurumsal vitrin ve talep üretimi.</p></article>
+          <article class="service-card reveal delay-3"><span>04</span><h3>Kiralama Çözümleri</h3><p>Düzenli portföy yönetimi, hızlı dönüş ve seçici kiracı eşleşmesi.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projeler">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow dark">Projeler</span>
+            <h2>Devam eden ve teslim edilen işler için <em>ayrı proje vitrini.</em></h2>
+          </div>
+          <div class="project-tabs">
+            <button type="button" class="project-tab active" data-project-filter="all">Tümü</button>
+            <button type="button" class="project-tab" data-project-filter="devam">Devam Eden</button>
+            <button type="button" class="project-tab" data-project-filter="tamam">Tamamlanan</button>
+          </div>
+        </div>
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section region-section">
+      <div class="shell region-layout">
+        <div class="region-copy reveal">
+          <span class="eyebrow dark">Çalışılan Bölgeler</span>
+          <h2>Ordu ve Giresun hattında güçlü <em>bölgesel uzmanlık.</em></h2>
+          <p>Altınordu, Perşembe, Gülyalı, Ulubey ve Keşap odağında; yaşam, yatırım, arsa ve ticari segmentleri birlikte ele alan kapsayıcı portföy yaklaşımı.</p>
+          <div class="region-tabs">
+            <button type="button" class="region-tab active" data-region="altinordu">Altınordu</button>
+            <button type="button" class="region-tab" data-region="persembe">Perşembe</button>
+            <button type="button" class="region-tab" data-region="gulyali">Gülyalı</button>
+            <button type="button" class="region-tab" data-region="ulubey">Ulubey</button>
+            <button type="button" class="region-tab" data-region="kesap">Keşap</button>
+          </div>
+        </div>
+        <div class="region-panel reveal delay-1">
+          <img id="regionImage" src="https://images.pexels.com/photos/323705/pexels-photo-323705.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Bölge görseli" />
+          <div class="region-body">
+            <span id="regionLabel">ALTINORDU</span>
+            <h3 id="regionTitle">Şehir yaşamı ve yüksek talep dengesini buluşturan dinamik pazar.</h3>
+            <p id="regionText">Konut ve yatırım portföylerinin birlikte aktığı, hızlı dönüş potansiyeli yüksek merkez bölge.</p>
+            <div class="region-tags" id="regionTags"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section team-section" id="ekip">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow dark">Ekibimiz</span>
+            <h2>Büyük marka algısını güçlendiren <em>fotoğraflı ekip sunumu.</em></h2>
+          </div>
+        </div>
+        <div class="team-grid" id="teamGrid"></div>
+      </div>
+    </section>
+
+    <section class="section alt-section insight-section">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow dark">Neden Bu Yapı?</span>
+            <h2>Daha az laf, daha çok etki ve daha güçlü <em>kurumsal izlenim.</em></h2>
+          </div>
+        </div>
+        <div class="insight-grid">
+          <article class="insight-card reveal"><strong>Ferah Görsel Dil</strong><p>Açık tonlar, premium kart sistemi ve büyük şirket hissini taşıyan düzen.</p></article>
+          <article class="insight-card reveal delay-1"><strong>Mobil Öncelik</strong><p>Buton, kart ve modal yapıları mobil ekranda taşma olmadan yeniden düzenlenir.</p></article>
+          <article class="insight-card reveal delay-2"><strong>Satışa Yakın Kurgu</strong><p>İlan arama, detay, değerleme ve ekip akışları doğrudan talep üretmeye odaklanır.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band reveal">
+      <div class="shell cta-band-inner">
+        <div>
+          <span>Hızlı Talep</span>
+          <h2>Mülkünüzü doğru stratejiyle konumlandırmak için <em>ön değerlendirme alın.</em></h2>
+        </div>
+        <button class="solid-btn" type="button" data-open="valuation">Talep Oluştur</button>
+      </div>
+    </section>
+
+    <section class="section" id="iletisim">
+      <div class="shell contact-layout">
+        <div class="contact-copy reveal">
+          <span class="eyebrow dark">İletişim</span>
+          <h2>Can Gayrimenkul ile hızlıca <em>bağlantı kurun.</em></h2>
+          <div class="contact-cards">
+            <article><small>Merkez</small><strong>Ordu</strong></article>
+            <article><small>Ofis Sahibi</small><strong>Hatice T.</strong></article>
+            <article><small>Telefon</small><strong>0 (532) 715 17 52</strong></article>
+            <article><small>Çalışılan Bölgeler</small><strong>Altınordu · Perşembe · Gülyalı · Ulubey · Keşap</strong></article>
+          </div>
+        </div>
+        <form class="contact-form reveal delay-1" id="contactForm">
+          <div class="form-intro"><span>Hızlı İletişim</span><p>Demo sürümde form, danışmana gönderilecek hazır iletişim akışı oluşturur.</p></div>
+          <label><span>Ad Soyad</span><input name="name" required autocomplete="name" placeholder="Adınız Soyadınız" /></label>
+          <label><span>Telefon</span><input name="phone" required autocomplete="tel" inputmode="tel" placeholder="05xx xxx xx xx" /></label>
+          <label><span>Konu</span><select name="topic"><option>Gayrimenkul Alımı</option><option>Gayrimenkul Satışı</option><option>Kiralama</option><option>Proje Bilgisi</option><option>Ücretsiz Değerleme</option></select></label>
+          <button class="solid-btn full" type="submit">Mesaj Hazırla</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer-row">
+      <div class="footer-brand">
+        <img src="assets/can-monogram.svg" alt="Can Gayrimenkul logosu" class="footer-logo" />
+        <div>
+          <strong>CAN GAYRİMENKUL</strong>
+          <small>Premium demo web sitesi</small>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#ilanlar">İlanlar</a>
+        <a href="#projeler">Projeler</a>
+        <a href="#ekip">Ekibimiz</a>
+        <a href="#iletisim">İletişim</a>
+      </div>
+      <div class="footer-credit">Siteyi yapan şirket <a href="https://vertexa.com.tr" target="_blank" rel="noopener">Vertexa Yazılım</a></div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <button type="button" data-open="search">İlan Ara</button>
+    <button type="button" data-open="valuation">Değerleme</button>
+    <a href="#iletisim">İletişim</a>
+  </div>
+
+  <div class="modal" id="searchModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel search-panel" role="dialog" aria-modal="true" aria-label="İlan arama">
+      <button class="modal-close" type="button" data-close aria-label="Kapat">×</button>
+      <div class="modal-head"><span>AKILLI ARAMA</span><h2>Aradığınız mülke hızlı ulaşın.</h2></div>
+      <div class="modal-filters">
+        <label><span>İşlem</span><select id="filterType"><option value="all">Tümü</option><option value="satilik">Satılık</option><option value="kiralik">Kiralık</option></select></label>
+        <label><span>Kategori</span><select id="filterCategory"><option value="all">Tümü</option><option value="daire">Daire</option><option value="villa">Villa</option><option value="arsa">Arsa</option><option value="ticari">Ticari</option></select></label>
+        <label><span>Bölge</span><select id="filterRegion"><option value="all">Tümü</option><option value="altinordu">Altınordu</option><option value="persembe">Perşembe</option><option value="gulyali">Gülyalı</option><option value="ulubey">Ulubey</option><option value="kesap">Keşap</option></select></label>
+        <label><span>Maks. Fiyat</span><select id="filterPrice"><option value="999999999">Farketmez</option><option value="5000000">5.000.000 TL</option><option value="10000000">10.000.000 TL</option><option value="15000000">15.000.000 TL</option><option value="25000000">25.000.000 TL</option></select></label>
+      </div>
+      <div class="results-bar"><span id="resultCount">0 sonuç</span><button type="button" class="clear-btn" id="clearFilters">Temizle</button></div>
+      <div class="modal-listings" id="modalListingGrid"></div>
+    </div>
+  </div>
+
+  <div class="modal" id="listingModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel listing-modal" role="dialog" aria-modal="true" aria-label="İlan detayı">
+      <button class="modal-close" type="button" data-close aria-label="Kapat">×</button>
+      <div id="listingDetail"></div>
+    </div>
+  </div>
+
+  <div class="modal" id="valuationModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel valuation-panel" role="dialog" aria-modal="true" aria-label="Değerleme formu">
+      <button class="modal-close" type="button" data-close aria-label="Kapat">×</button>
+      <div class="modal-head"><span>ÜCRETSİZ ÖN DEĞERLEME</span><h2>Mülkünüz için hızlı talep bırakın.</h2></div>
+      <form id="valuationForm" class="valuation-form">
+        <div class="step-dots"><span class="active"></span><span></span><span></span></div>
+        <div class="form-step active">
+          <label><span>Gayrimenkul Tipi</span><select name="property" required><option>Daire</option><option>Villa</option><option>Arsa</option><option>Ticari</option><option>Diğer</option></select></label>
+          <label><span>İşlem Türü</span><select name="goal" required><option>Satış</option><option>Kiralama</option><option>Genel Değer Bilgisi</option></select></label>
+          <label><span>Bölge</span><input name="district" required placeholder="Örn. Altınordu" /></label>
+          <button class="solid-btn full next-step" type="button">Devam Et</button>
+        </div>
+        <div class="form-step">
+          <label><span>Brüt m²</span><input name="sqm" required inputmode="numeric" placeholder="Örn. 160" /></label>
+          <label><span>Oda Sayısı</span><select name="rooms"><option>1+1</option><option>2+1</option><option>3+1</option><option>4+1</option><option>5+1 ve üzeri</option><option>Uygulanmaz</option></select></label>
+          <label><span>Beklenen Fiyat</span><input name="expectation" inputmode="numeric" placeholder="Opsiyonel" /></label>
+          <div class="step-actions"><button class="soft-btn full prev-step" type="button">Geri</button><button class="solid-btn full next-step" type="button">Devam Et</button></div>
+        </div>
+        <div class="form-step">
+          <label><span>Ad Soyad</span><input name="name" required autocomplete="name" /></label>
+          <label><span>Telefon</span><input name="phone" required autocomplete="tel" inputmode="tel" placeholder="05xx xxx xx xx" /></label>
+          <label><span>Not</span><textarea name="note" rows="3" placeholder="Ek not ekleyebilirsiniz"></textarea></label>
+          <div class="step-actions"><button class="soft-btn full prev-step" type="button">Geri</button><button class="solid-btn full" type="submit">Talebi Oluştur</button></div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
